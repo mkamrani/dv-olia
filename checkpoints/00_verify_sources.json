@@ -1,0 +1,32 @@
+{
+  "datasets_dir": "/Users/mohsen/Documents/me/olia/data-vis-a1/datasets",
+  "files_expected": {
+    "DCJ sales March 2017 metro LGAs (issue 120)": {
+      "matching_filenames_in_datasets": [
+        "Sales_GMR_Trend_91q1-17q1 - Until 2017 (1).xls",
+        "Sales_GMR_Trend_91q1-17q1 - Until 2017.xls"
+      ],
+      "url": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/previous-rent-and-sales-reports/issue-120-sales-march-2017-metro-lgas.xls",
+      "note": "Local file is a GMR quarterly median trend to Mar Qtr 2017 (All / Non-strata / Strata). Filename may differ from the URL; structure matches metro LGA quarterly medians."
+    },
+    "DCJ sales June 2021 (issue 137)": {
+      "matching_filenames_in_datasets": [
+        "issue-137-sales-tables-june-2021-quarter (1).xlsx",
+        "issue-137-sales-tables-june-2021-quarter.xlsx"
+      ],
+      "url": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/previous-rent-and-sales-reports/issue-137-sales-tables-june-2021.xlsx",
+      "note": null
+    },
+    "ABS 6401.0 CPI \u2014 Table 9 workbook": {
+      "matching_filenames_in_datasets": [
+        "Table 9.xlsx"
+      ],
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "note": "Use 'Index Numbers ; All groups CPI ; Sydney' (Series A2325806K), June quarter per year."
+    }
+  },
+  "downloads_attempted": [],
+  "pre2017_path_exists": true,
+  "issue137_path_exists": true,
+  "cpi_table9_exists": true
+}
